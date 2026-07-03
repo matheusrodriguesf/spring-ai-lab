@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: gemini-chat-api
+  ai:
+    google:
+      genai:
+        api-key: ${GOOGLE_GENAI_API_KEY}
+        model: gemini-pro
